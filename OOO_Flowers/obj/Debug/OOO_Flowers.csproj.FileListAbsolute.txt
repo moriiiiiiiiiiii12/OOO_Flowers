@@ -1,0 +1,16 @@
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\bin\Debug\OOO_Flowers.exe.config
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\bin\Debug\OOO_Flowers.exe
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\bin\Debug\OOO_Flowers.pdb
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.csproj.AssemblyReference.cache
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.Aurthoriz.resources
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.Properties.Resources.resources
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.csproj.GenerateResource.cache
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.csproj.CoreCompileInputs.cache
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.exe
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.pdb
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.EditProduct.resources
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.Product.resources
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\bin\Debug\OOO_Flowers.exe.manifest
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\bin\Debug\OOO_Flowers.application
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.exe.manifest
+C:\Users\l1f4ck\Documents\CSharpProjects\OOO_Flowers\OOO_Flowers\obj\Debug\OOO_Flowers.application
